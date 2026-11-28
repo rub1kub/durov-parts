@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "canvas": {
+    "width": 2048,
+    "height": 2048,
+    "colorSpace": "sRGB"
+  },
+  "background": {
+    "path": "assets/nft/puzzle-base.png",
+    "nativeWidth": 1254,
+    "nativeHeight": 1254,
+    "resize": "contain",
+    "style": "warm satin gold/champagne matching reference/composition-reference.png; dark-brown surroundings; soft gradient; preserve reference brightness; no added glow or overexposure",
+    "colorReferencePath": "reference/composition-reference.png",
+    "referenceMidtonesRGB": [
+      [
+        200,
+        150,
+        108
+      ],
+      [
+        206,
+        153,
+        110
+      ],
+      [
+        211,
+        161,
+        118
+      ],
+      [
+        210,
+        154,
+        105
+      ],
+      [
+        203,
+        146,
+        98
+      ]
+    ],
+    "referenceBackdropRGB": [
+      [
+        30,
+        18,
+        15
+      ],
+      [
+        36,
+        22,
+        18
+      ]
+    ]
+  },
+  "identitySource": {
+    "path": "assets/original/durov-figurine.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024,
+    "sourceAlphaBBox": {
+      "left": 181,
+      "top": 24,
+      "rightExclusive": 991,
+      "bottomExclusive": 1023
+    },
+    "alphaThreshold": 1,
+    "preserveSourceBytes": true
+  },
+  "figure": {
+    "path": "assets/nft/figurine-studio-v2.png",
+    "sha256": "8bb50a5d0f41a766360c15bb8cd41d6ae46e45453ee6c73285ba62da5564563a",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "alphaThreshold": 4,
+    "sourceAlphaBBox": {
+      "left": 225,
+      "top": 27,
+      "rightExclusive": 1181,
+      "bottomExclusive": 1235
+    },
+    "slotNormalized": {
+      "x": 0.19,
+      "y": 0.035,
+      "width": 0.69,
+      "height": 0.8
+    },
+    "fit": "contain-visible-alpha-bbox",
+    "alignX": "center",
+    "alignY": "center",
+    "preserveSourceBytes": true,
+    "effects": []
+  },
+  "caption": {
+    "template": "Part {index}",
+    "fontPath": "assets/fonts/DMSans-Variable.ttf",
+    "fontFamily": "DM Sans",
+    "fontWeight": 500,
+    "fontSizeNormalized": 0.06,
+    "centerXNormalized": 0.5,
+    "baselineYNormalized": 0.935,
+    "fill": "#EEE2D1",
+    "boundsNormalized": {
+      "x": 0.08,
+      "y": 0.88,
+      "width": 0.84,
+      "height": 0.08
+    },
+    "fontSha256": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+    "fontStyle": "Medium"
+  },
+  "index": {
+    "onchainMin": 0,
+    "onchainMax": 999,
+    "displayMin": 1,
+    "displayMax": 1000,
+    "displayOffset": 1,
+    "minimumDigits": 3
+  },
+  "animation": {
+    "path": "assets/original/durov-figurine.tgs",
+    "sourceWidth": 512,
+    "sourceHeight": 512,
+    "frameRate": 60,
+    "inPoint": 0,
+    "outPointExclusive": 179,
+    "use": "Mini App source animation on its native canvas",
+    "applyPngCrop": false
+  },
+  "previews": {
+    "indices": [
+      1,
+      17,
+      500,
+      1000
+    ],
+    "widths": [
+      160,
+      240,
+      320
+    ]
+  },
+  "rules": {
+    "sameBackgroundForAllParts": true,
+    "sameFigureForAllParts": true,
+    "onlyIndexChanges": true,
+    "percentOnImage": false,
+    "exactShareShownBeforePurchase": true,
+    "regenerateWithAI": false
+  }
+}

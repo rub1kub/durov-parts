@@ -1,0 +1,37 @@
+[Unit]
+Description=Durov Parts Telegram Mini App
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+User=durov-parts
+StateDirectory=durov-parts
+StateDirectoryMode=0700
+WorkingDirectory=/srv/durov-parts/current
+Environment=NODE_ENV=production
+Environment=MAINNET_REGISTRAR_COMMAND=/srv/durov-parts/current/chain/mainnet/registrar.mjs
+Environment=MAINNET_REGISTRAR_STATE=/var/lib/durov-parts/registrar-requests
+Environment=MAINNET_ACTIVATION_STATE=/var/lib/durov-parts/activation
+EnvironmentFile=/etc/durov-parts/app.env
+EnvironmentFile=-/etc/durov-parts/mainnet.env
+ExecStart=/usr/bin/node server/main.mjs
+Restart=on-failure
+RestartSec=3s
+TimeoutStopSec=20s
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+ProtectKernelTunables=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+LockPersonality=true
+MemoryMax=384M
+
+[Install]
+WantedBy=multi-user.target

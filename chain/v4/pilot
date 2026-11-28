@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+"""Serialize V4 wallet operations on the credential already selected by the operator."""
+import fcntl
+import os
+from pathlib import Path
+import sys
+
+cli = Path(__file__).resolve().parents[1] / "testnet" / "v4" / "cli.mjs"
+args = sys.argv[1:]
+if Path(sys.argv[0]).name == "bind-referral":
+    args = ["bind-referral"]
+if args and args[0] in {"run", "open", "vote", "bind-referral"}:
+    path = os.environ.get("TESTNET_REGISTRAR_FILE") if args[0] == "bind-referral" else next(
+        (args[i + 1] for i, arg in enumerate(args[:-1]) if arg == "--private"), None
+    )
+    if not path:
+        sys.exit("Missing V4 signer file.")
+    fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW)
+    fcntl.flock(fd, fcntl.LOCK_EX)
+    os.set_inheritable(fd, True)
+os.execvp("node", ["node", str(cli), *args])

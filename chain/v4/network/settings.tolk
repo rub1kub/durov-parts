@@ -1,0 +1,1 @@
+const RELEASE_NETWORK_ID = -3

@@ -1,0 +1,42 @@
+[Unit]
+Description=Durov Parts TON testnet pilot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+User=durov-parts-test
+StateDirectory=durov-parts-test
+StateDirectoryMode=0700
+RuntimeDirectory=durov-parts-test
+RuntimeDirectoryMode=0700
+WorkingDirectory=/srv/durov-parts/current
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/durov-parts/app.env
+EnvironmentFile=/srv/durov-parts/current/deploy/test.env
+EnvironmentFile=-/etc/durov-parts/test.env
+Environment=TESTNET_REGISTRAR_FILE=%t/durov-parts-test/registrar.json
+LoadCredential=pilot-registrar:/etc/durov-parts/durov-parts-pilot-04-registrar.json
+UnsetEnvironment=MAINNET_ACTIVATION_STATE MAINNET_REGISTRAR_COMMAND MAINNET_REGISTRAR_SIGNER MAINNET_REGISTRAR_PLAN MAINNET_REGISTRAR_STATE WEBHOOK_SECRET HOLDER_CHAT_ID TONCENTER_API_KEY TONAPI_KEY
+# LoadCredential may expose a service ACL. The signer requires an owner-only inode.
+ExecStartPre=/usr/bin/install -m 0400 %d/pilot-registrar %t/durov-parts-test/registrar.json
+ExecStart=/usr/bin/node server/main.mjs
+Restart=on-failure
+RestartSec=3s
+TimeoutStopSec=20s
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+ProtectKernelTunables=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+LockPersonality=true
+MemoryMax=384M
+
+[Install]
+WantedBy=multi-user.target

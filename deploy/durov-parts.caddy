@@ -1,0 +1,11 @@
+# Durov Parts
+durov.grampump.app {
+    encode zstd gzip
+    redir /test /test/ 308
+    handle_path /test/* {
+        reverse_proxy 127.0.0.1:9483
+    }
+    handle {
+        reverse_proxy 127.0.0.1:9482
+    }
+}

@@ -1,0 +1,431 @@
+{
+  "scope": "local TVM",
+  "contractVersion": 4,
+  "snapshots": {
+    "open": {
+      "phase": 1,
+      "sold": 1,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 1,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 0,
+        "upgradeSellVotes": 0,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": false
+      },
+      "execution": {
+        "phase": 1,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 0,
+        "choice": -1,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": [
+        {
+          "index": 0,
+          "owned": true,
+          "confirmed": true,
+          "choice": -1,
+          "canRequestRound": false,
+          "canVote": false
+        }
+      ]
+    },
+    "ready_to_vote": {
+      "phase": 1,
+      "sold": 1,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 1,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 0,
+        "upgradeSellVotes": 0,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": true
+      },
+      "execution": {
+        "phase": 1,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 0,
+        "choice": -1,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": [
+        {
+          "index": 0,
+          "owned": true,
+          "confirmed": true,
+          "choice": -1,
+          "canRequestRound": false,
+          "canVote": true
+        }
+      ]
+    },
+    "voted_keep": {
+      "phase": 1,
+      "sold": 1,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 1,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 1,
+        "sellVotes": 0,
+        "upgradeSellVotes": 0,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": true
+      },
+      "execution": {
+        "phase": 1,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 0,
+        "choice": -1,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": [
+        {
+          "index": 0,
+          "owned": true,
+          "confirmed": true,
+          "choice": 0,
+          "canRequestRound": false,
+          "canVote": false
+        }
+      ]
+    },
+    "voted_sell": {
+      "phase": 1,
+      "sold": 1,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 1,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 1,
+        "upgradeSellVotes": 0,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": true
+      },
+      "execution": {
+        "phase": 1,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 0,
+        "choice": -1,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": [
+        {
+          "index": 0,
+          "owned": true,
+          "confirmed": true,
+          "choice": 1,
+          "canRequestRound": false,
+          "canVote": false
+        }
+      ]
+    },
+    "voted_upgrade_sell": {
+      "phase": 1,
+      "sold": 1,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 1,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 0,
+        "upgradeSellVotes": 1,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": true
+      },
+      "execution": {
+        "phase": 1,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 0,
+        "choice": -1,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": [
+        {
+          "index": 0,
+          "owned": true,
+          "confirmed": true,
+          "choice": 2,
+          "canRequestRound": false,
+          "canVote": false
+        }
+      ]
+    },
+    "decided_keep": {
+      "phase": 1,
+      "sold": 501,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 3,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 2000691200,
+        "keepVotes": 501,
+        "sellVotes": 0,
+        "upgradeSellVotes": 0,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": false
+      },
+      "execution": {
+        "phase": 1,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 1,
+        "choice": 0,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": []
+    },
+    "decided_sell": {
+      "phase": 2,
+      "sold": 501,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 4,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 501,
+        "upgradeSellVotes": 0,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": false
+      },
+      "execution": {
+        "phase": 2,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 1,
+        "choice": 1,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": []
+    },
+    "decided_upgrade_sell": {
+      "phase": 2,
+      "sold": 501,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 5,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 0,
+        "upgradeSellVotes": 501,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": false
+      },
+      "execution": {
+        "phase": 2,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 1,
+        "choice": 2,
+        "reportedAt": 0,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "gross": "0",
+        "upgradeCost": "0",
+        "expectedDeposit": "0",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": []
+    },
+    "reported_upgrade_sell": {
+      "phase": 3,
+      "sold": 501,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 5,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 0,
+        "upgradeSellVotes": 501,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": false
+      },
+      "execution": {
+        "phase": 3,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 1,
+        "choice": 2,
+        "reportedAt": 2000604800,
+        "fundedAt": 0,
+        "redeemed": 0,
+        "evidenceHash": "0707070707070707070707070707070707070707070707070707070707070707",
+        "gross": "1000000059",
+        "upgradeCost": "100000003",
+        "expectedDeposit": "900000056",
+        "deposited": "0",
+        "platformFee": "0",
+        "distributable": "0",
+        "perPart": "0"
+      },
+      "parts": []
+    },
+    "funded_upgrade_sell": {
+      "phase": 4,
+      "sold": 501,
+      "governance": {
+        "version": 4,
+        "round": 1,
+        "state": 5,
+        "openedAt": 2000000000,
+        "endsAt": 2000604800,
+        "nextOpenAt": 0,
+        "keepVotes": 0,
+        "sellVotes": 0,
+        "upgradeSellVotes": 501,
+        "threshold": 501,
+        "total": 1000,
+        "canRequestRound": false,
+        "canVote": false
+      },
+      "execution": {
+        "phase": 4,
+        "custodianReady": true,
+        "registrarReady": true,
+        "round": 1,
+        "choice": 2,
+        "reportedAt": 2000604800,
+        "fundedAt": 2000604800,
+        "redeemed": 0,
+        "evidenceHash": "0707070707070707070707070707070707070707070707070707070707070707",
+        "gross": "1000000059",
+        "upgradeCost": "100000003",
+        "expectedDeposit": "900000056",
+        "deposited": "900000056",
+        "platformFee": "45000002",
+        "distributable": "855000054",
+        "perPart": "855000"
+      },
+      "parts": []
+    }
+  }
+}

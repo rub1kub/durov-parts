@@ -1,0 +1,24 @@
+{
+  "format": "durov-parts-testnet-plan-v1",
+  "network": "-3",
+  "contractVersion": 3,
+  "pilotId": "durov-parts-pilot-03",
+  "primaryEndsAt": 1802964209,
+  "wallets": {
+    "sponsor": "0QAxRwmTIJRNIbaGaoEwvXjjQXq9MwVznqjX3SR0rO59EZX2",
+    "treasury": "0QCJp42fBxYijtjTeVCJlf94EeuKTq028pxB11THa3BlmhVr",
+    "fees": "0QBjC3md9eWnZw4Oc7HNcPVqWNnYzWeAVyroxi75T2mhO3lp",
+    "registrar": "0QCZjlqkfisD7NnZDWjTJPxLlm9On0TFJiq6E-TaS-1s0A5c",
+    "buyer": "0QDz4NGjsbTowZUp22omDIfMS2CEWaVI4jnA8IojdbpCjHBq",
+    "referrer": "0QBB1YlsMSlKzUbapOmWSV71xZS5nYYdXMfNRYu_uyMDjwGU"
+  },
+  "original": "kQDXtmCPolfweiK3xaliqdknZbDezxgvgJs58hY3VWYcxSsA",
+  "originalCollection": "kQBh8bmKyRDnoA6elXEbqgFBpdnVIRjIefnZ2oAJQr6OTuVw",
+  "partsCollection": "kQBCAL2HPfLx1ryle1qJGdQqP7ZrPGiXDlAvVekIboHq2QEs",
+  "partsCollectionCodeHash": "15c309a69e9ed0e85e64e8407521957d2392aa62a49e6ccffd091cd12bd6ad21",
+  "itemCodeHash": "72ba24639cf5e3b9de822471fc8d3e9a7bed70621612b0ed75b1c8760faab2d3",
+  "originalCollectionCodeHash": "49bc831f0d7785a71044c79b3134c4cc31cc97d3731dfc26062275b03e24885d",
+  "originalCodeHash": "72ba24639cf5e3b9de822471fc8d3e9a7bed70621612b0ed75b1c8760faab2d3",
+  "minimumColdSponsorNano": "940000000",
+  "metadataBase": "https://durov.grampump.app/test/nft/"
+}

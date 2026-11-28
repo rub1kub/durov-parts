@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-bot="__BOT_USERNAME__" data-owner-page="__OWNER_PAGE__" data-app-version="__APP_VERSION__">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+  <title>Durov Parts · __OWNER_TITLE__</title>
+  <link rel="stylesheet" href="__CSS__"><link rel="stylesheet" href="__ISSUE_CSS__">
+  <script src="__BRIDGE__"></script><script defer src="__ISSUE__"></script>
+</head>
+<body class="issue-page">
+  <main class="issue-card">
+    <img class="issue-cover" src="/nft/puzzle-01/images/collection.webp" width="80" height="80" alt="">
+    <h1 id="title">Durov Parts</h1>
+    <p id="terms"></p><p id="fees"></p><p id="role"></p>
+    <p id="instruction"></p>
+    <section id="admin-summary" hidden>
+      <dl class="admin-stats">
+        <div class="admin-rate"><dt id="current-label"></dt><dd><span id="current-price"></span> <small>TON</small></dd></div>
+        <div><dt id="issued-label"></dt><dd id="issued-count"></dd></div>
+        <div><dt id="remaining-label"></dt><dd id="remaining-count"></dd></div>
+        <div id="pending-mints" hidden><dt id="pending-label"></dt><dd id="pending-count"></dd></div>
+      </dl>
+    </section>
+    <ul id="referrals" hidden></ul>
+    <p id="account" hidden></p>
+    <form id="price-form" hidden>
+      <label id="price-label" for="new-price"></label>
+      <div class="price-entry"><input id="new-price" type="text" inputmode="decimal" autocomplete="off" maxlength="18" aria-describedby="price-unit" required><span id="price-unit">TON</span></div>
+      <button id="set-price" class="primary" type="submit"></button>
+    </form>
+    <p id="feedback" role="status" aria-live="polite"></p>
+    <div id="admin-funds" hidden><span id="funds-label"></span><strong id="funds-amount"></strong><a id="funds-link" href="/?tab=market&amp;section=mine" hidden></a></div>
+    <button id="action" type="button" class="primary" hidden></button>
+    <a id="telegram" class="primary" hidden></a>
+    <button id="switch" type="button" hidden></button>
+  </main>
+</body></html>

@@ -1,0 +1,36 @@
+[package]
+name = "durov-parts-mainnet-v4"
+description = "Durov Parts mainnet Telegram gift custody V4"
+version = "4.0.0"
+license = "MIT"
+
+[toolchain]
+acton = "1.1.0"
+
+[contracts.NftCollection]
+display-name = "NftCollection"
+src = "../v4/contracts/NftCollection.tolk"
+depends = ["NftItem"]
+
+[contracts.NftItem]
+display-name = "NftItem"
+src = "contracts/NftItem.tolk"
+depends = []
+
+[test]
+
+[fmt]
+width = 100
+ignore = []
+
+[import-mappings]
+network = "network"
+acton = "../v4/.acton"
+v3 = "../contracts"
+contracts = "../v4/contracts"
+gen = "gen"
+tests = "../v4/tests"
+wrappers = "../v4/wrappers"
+
+# Check full Acton.toml reference and all available keys:
+# https://ton-blockchain.github.io/acton/docs/acton-toml

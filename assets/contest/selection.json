@@ -1,0 +1,631 @@
+{
+  "source": "https://contest.com/artists?mode=all",
+  "onboarding": [
+    "7434-7b79117333",
+    "7322-b54f5b6a0c",
+    "7428-22e3154467"
+  ],
+  "models": [
+    {
+      "id": "7292-0c3c98e840",
+      "author": "Posh Yak",
+      "entry": "https://contest.com/artists/entry7292",
+      "entryId": 7292,
+      "sourceFilename": "FunkoPD-schoolboy.tgs",
+      "tgsSha256": "41b8341ef1a849c02cf1626de87f6ba2d89101dcd90b87d31e8850f6c7f67cf6",
+      "posterSha256": "680dac4c39d1f745babc2cd57d6c208d302b4c53c712dd49917fd20a9d449a6a"
+    },
+    {
+      "id": "7321-c36b5dd52a",
+      "author": "Hairy Goose",
+      "entry": "https://contest.com/artists/entry7321",
+      "entryId": 7321,
+      "sourceFilename": "FunkoPD_superman.tgs",
+      "tgsSha256": "d9b4c5969501fa92ca5f6de33c0499ca2e34a0753c27ca3d02badb22321a2ac5",
+      "posterSha256": "0594d79914f2c8d488f28e8edae26aa9268076a508176ccdd24e66a91097667a"
+    },
+    {
+      "id": "7328-ed51e382c7",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "11 Easter.tgs",
+      "tgsSha256": "433926451f8f6bbf3752c2b19a9c6bccc442ce9409d46d70b5492ee8fabfaf9c",
+      "posterSha256": "7e5e72c21708deba551050dd7aca155b0ca2bb324c6fdb5fc3336c439d7538bc"
+    },
+    {
+      "id": "7328-39cd8a01a3",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "12 Guardian of Freedom.tgs",
+      "tgsSha256": "e0582f95235a83ce3d00636ad8f1bfaa404f03c3bf54537eb21cda75b4478580",
+      "posterSha256": "229465ed5903a5207f9f5d6055719ddf57515d64889ed06d2e01ec419d5ccf3a"
+    },
+    {
+      "id": "7328-dd8fc64085",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "13 Noir Walker.tgs",
+      "tgsSha256": "fe687400a9406f55ad2f59eaf7cca9a5644cb40126071afa2f95bc66bd31b436",
+      "posterSha256": "e20816a1c17ddaec1e1bbc940d9e7bd66831f5bda318a5e12531326d21135dc8"
+    },
+    {
+      "id": "7328-ec9d38b58d",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "14 Evenki warrior.tgs",
+      "tgsSha256": "ae79df88376bf80858a9512214b7d0ad26ca50a9d6a8938d1b2d1061d2d36bb6",
+      "posterSha256": "4890d007a8c92cba3e2149d68e844946e3e7817ef4773ad2aa053a8718e7cab3"
+    },
+    {
+      "id": "7328-e436bc5ed6",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "2 Cosmic Singularity.tgs",
+      "tgsSha256": "f65b7834c2d507dfdc530946682ad28aa187b8a56961d81b82b0cda1545e85e7",
+      "posterSha256": "5bdc20652ddf279a04cbebf3b19fb3cf2ce9e2834580c0cb77bd3c42ffb6cc4e"
+    },
+    {
+      "id": "7328-581878b4ff",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "4 Maximus.tgs",
+      "tgsSha256": "51fac9f547b8c9d76d13cc7f6b1766b41b0696da9c4a640592238a55fa7f7638",
+      "posterSha256": "5d068c0b3c306ad810397ea4cb6d94fb2efa199478386b8e6a6aab4afce3df25"
+    },
+    {
+      "id": "7328-11280484cd",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "5 Childhood Photo.tgs",
+      "tgsSha256": "dd58f6acd9508bbf3f9b0ec85c33b2903a8b8076013b8746f73c91ee05e14844",
+      "posterSha256": "8475c3d1af12bef6ca6c633ef01ce6c8d866ac083c8473dd980cb20abd5444a3"
+    },
+    {
+      "id": "7328-3c4b821146",
+      "author": "Funky Clam",
+      "entry": "https://contest.com/artists/entry7328",
+      "entryId": 7328,
+      "sourceFilename": "9 Galactic Chaos.tgs",
+      "tgsSha256": "115eedb1a54546a2853b4c0d87a8afea896cfdf1863cdd5faf2e8b25962dcd6f",
+      "posterSha256": "fefc144b3c12f40c536c8cc2b6219e43b8e11d9e96c424529d66d9dbec0786dc"
+    },
+    {
+      "id": "7339-dcaedfc4e3",
+      "author": "Wise Swan",
+      "entry": "https://contest.com/artists/entry7339",
+      "entryId": 7339,
+      "sourceFilename": "pavel.tgs",
+      "tgsSha256": "a8eddfcfde70e9c92257eb72fb45b7ef871e448cf5ac19ddecca91bac76edac0",
+      "posterSha256": "e46579cf9581ec52ed76dc98d68375ad611c03145755c340b1bb43a3245863f4"
+    },
+    {
+      "id": "7350-eb8069fc4e",
+      "author": "Stone Mule",
+      "entry": "https://contest.com/artists/entry7350",
+      "entryId": 7350,
+      "sourceFilename": "Devil.tgs",
+      "tgsSha256": "88fe69d191138f21804baaa091feb8d584a3e3135e82bd60beed45f6e222cea2",
+      "posterSha256": "c153774320a1a1f4df71c5dc13940f630a2029f8a6d3f8d1bd48e662a0ee0efc"
+    },
+    {
+      "id": "7350-7596fc1507",
+      "author": "Stone Mule",
+      "entry": "https://contest.com/artists/entry7350",
+      "entryId": 7350,
+      "sourceFilename": "Statue.tgs",
+      "tgsSha256": "cd4ed5a668e68211c364dda22c3a112a25b2c49823a6f86fcdaed1c584472fd3",
+      "posterSha256": "fe1585fc439f72a7786d0d10883867263717b9213327a3c24eb41aa7d0f63076"
+    },
+    {
+      "id": "7367-81dc62e48f",
+      "author": "Quiet Squirrel",
+      "entry": "https://contest.com/artists/entry7367",
+      "entryId": 7367,
+      "sourceFilename": "HeisenPD.tgs",
+      "tgsSha256": "513ccde403af31f1b3d602e85a0b5656ad50956ba05adc6b46c61c6cd1bd1ddb",
+      "posterSha256": "3ed967bbaad9bd7a752fa31ab00b1a067d5df3047623cec9192925a7ff3d5011"
+    },
+    {
+      "id": "7418-0e04e916b5",
+      "author": "Merry Spider",
+      "entry": "https://contest.com/artists/entry7418",
+      "entryId": 7418,
+      "sourceFilename": "PD_artcontest.tgs",
+      "tgsSha256": "900db36d38fb15f42d924b09bea02070f822ffc4fa26063ff1a6cbc768a621b8",
+      "posterSha256": "1eeb5dc889aa24b5ea2b578b1a6c19abb1cbdbe5f70318cc8ca53161feea5228"
+    },
+    {
+      "id": "7420-03842516f6",
+      "author": "Magic Gorilla",
+      "entry": "https://contest.com/artists/entry7420",
+      "entryId": 7420,
+      "sourceFilename": "AquaPaul.tgs",
+      "tgsSha256": "36fa7eeec755570e0a62e5a84b60b4582215c468268d483748bd36f6f4a2b4c6",
+      "posterSha256": "e728a1ee36fa5f08d294f2484c4372864af6dcf0c3876b91bc4c17bcb43a830f"
+    },
+    {
+      "id": "7420-3183c819e3",
+      "author": "Magic Gorilla",
+      "entry": "https://contest.com/artists/entry7420",
+      "entryId": 7420,
+      "sourceFilename": "LilFroggy.tgs",
+      "tgsSha256": "c7b27f730c349a8328b6a3822fbb556e84876dd4cc876c58113381585fd6fa4c",
+      "posterSha256": "dd09f72487e8bfaac1770fd24f49d243218103a8e14135c3722c31c50e2758eb"
+    },
+    {
+      "id": "7428-22e3154467",
+      "author": "Noble Bat",
+      "entry": "https://contest.com/artists/entry7428",
+      "entryId": 7428,
+      "sourceFilename": "Gentleman.tgs",
+      "tgsSha256": "3d5d893495526df5aa962e7048bdb347cb0fcb6139c1dec35b4f8bc5c15394ca",
+      "posterSha256": "41bbbd7e46785110fb248c81f0d4d5ccf0a089014f234079e39a18f0dd3e62e9"
+    },
+    {
+      "id": "7428-ac2c9ae72b",
+      "author": "Noble Bat",
+      "entry": "https://contest.com/artists/entry7428",
+      "entryId": 7428,
+      "sourceFilename": "Monk.tgs",
+      "tgsSha256": "322c8d0ed252d7201601cedf00ad206ba37d7abad9111b56f7539f953cdede9e",
+      "posterSha256": "22d4667c2e3790d01591b3772ea4371df5afe830dfac7fa1081fc8b7abfe1994"
+    },
+    {
+      "id": "7428-4be5fd457f",
+      "author": "Noble Bat",
+      "entry": "https://contest.com/artists/entry7428",
+      "entryId": 7428,
+      "sourceFilename": "Neo.tgs",
+      "tgsSha256": "397c8bc9822a0166ebe446e82f7257a6c8ecace77deee90411fc51b094aec6c6",
+      "posterSha256": "8663e9bced4716f4eb8bf28c3f6d0f8b2fbcbf57733e40baa64ccff5c2e9cdd4"
+    },
+    {
+      "id": "7429-21df019a8c",
+      "author": "Tactful Butterfly",
+      "entry": "https://contest.com/artists/entry7429",
+      "entryId": 7429,
+      "sourceFilename": "damn.tgs",
+      "tgsSha256": "745c73c780a0f23ca2ce375a7ae6baca771198d99f507dd7ac0bfe1c4676a35f",
+      "posterSha256": "14d6f87f4b33969aa02d40cfb44b3b3d76f103e1adfd0e00d3d3a09743ab11cc"
+    },
+    {
+      "id": "7429-4041f46cbd",
+      "author": "Tactful Butterfly",
+      "entry": "https://contest.com/artists/entry7429",
+      "entryId": 7429,
+      "sourceFilename": "duck.tgs",
+      "tgsSha256": "ce0b028d20e2f8ac2ce66505ebaaddc6e499f7cbcc5baf8c7cd38a406f3e989b",
+      "posterSha256": "393c8db6a8b94e7e9bd07f9c7ca6ec71a181726794c1dd960c5400eff5ec90b7"
+    },
+    {
+      "id": "7273-68b51adb60",
+      "author": "Dreamy Bee",
+      "entry": "https://contest.com/artists/entry7273",
+      "entryId": 7273,
+      "sourceFilename": "PD_Rome.tgs",
+      "tgsSha256": "3b1e87e34b1f97ae33cc18b636eedc6f55113d0ab0100b68658003d7b7f3a582",
+      "posterSha256": "2eb0092ee62f264be44930ffd303ee58d6b017f2090f63ffc9bd257ad4cbe07e"
+    },
+    {
+      "id": "7283-2569e4460f",
+      "author": "Strict Antelope",
+      "entry": "https://contest.com/artists/entry7283",
+      "entryId": 7283,
+      "sourceFilename": "bh stand.tgs",
+      "tgsSha256": "04e3b109ece139ebad6d034681c5eaa9699759a43d9455182e0414bda2c66088",
+      "posterSha256": "f126217d7e10749abb4afbb7ef10540b8986d3a99c284ec0d230873f5d51b89b"
+    },
+    {
+      "id": "7286-cc07e2f77a",
+      "author": "Crazy Hamster",
+      "entry": "https://contest.com/artists/entry7286",
+      "entryId": 7286,
+      "sourceFilename": "FunkoBATMAN.tgs",
+      "tgsSha256": "a1b4995839f391ba617db0e8c5d1fec58f8727b85cc21095e50e0ff4e78659e9",
+      "posterSha256": "be7f6e41e7a300885bb6f649bb49588e999008ac55edf8a6a2bac22cd969c12b"
+    },
+    {
+      "id": "7291-49649cbdb9",
+      "author": "Neat Rabbit",
+      "entry": "https://contest.com/artists/entry7291",
+      "entryId": 7291,
+      "sourceFilename": "2) IndianaJones_Funko.tgs",
+      "tgsSha256": "07e7beed44af925b0bb63cc9a8cd994f34df7f23f8a8a95b3e122f2acf7385e3",
+      "posterSha256": "5a2e1053f21c3f173e5ebfa0dfc666c32eccb20836bc023a45d3a419877fb3ef"
+    },
+    {
+      "id": "7298-013e05d330",
+      "author": "Quick Lion",
+      "entry": "https://contest.com/artists/entry7298",
+      "entryId": 7298,
+      "sourceFilename": "FawkesDurov.tgs",
+      "tgsSha256": "b1fbebf8bac63e023bc52671fcf93a22b3523cacf2ff7bece8986174bbe149a5",
+      "posterSha256": "c05e6547665fc10ca18a3eb5ce97aac85485ebabb00d0762e61c6c420ec3a50a"
+    },
+    {
+      "id": "7298-b4483c5ae6",
+      "author": "Quick Lion",
+      "entry": "https://contest.com/artists/entry7298",
+      "entryId": 7298,
+      "sourceFilename": "PDflare.tgs",
+      "tgsSha256": "f26bc35ba61e29a2c38e3c12dc12b5688a46b71688d0c5e01228dd4e3d41f54e",
+      "posterSha256": "19d7401d31e999bf53621329aedc9864d0738a017139226866ae2fa795b74343"
+    },
+    {
+      "id": "7298-e7c7bede67",
+      "author": "Quick Lion",
+      "entry": "https://contest.com/artists/entry7298",
+      "entryId": 7298,
+      "sourceFilename": "PDryu.tgs",
+      "tgsSha256": "7b067243ee0cf83a27405b79511e6bad6474655ca9f58689732c9ea2dc571be4",
+      "posterSha256": "798b8c1ececdb86b82e96e662f6d70d75d22e4b874b6b238315321145957bd51"
+    },
+    {
+      "id": "7298-be1cbd1edb",
+      "author": "Quick Lion",
+      "entry": "https://contest.com/artists/entry7298",
+      "entryId": 7298,
+      "sourceFilename": "PiccoloPD.tgs",
+      "tgsSha256": "004ff77600099cce47e7fff44ba1c57b9d2eaa2431f7496c570c8c9cd0543958",
+      "posterSha256": "3880d19f336e586a551cf037178dfbe3dc72695d003c82b40abb262796f9f56f"
+    },
+    {
+      "id": "7298-4e5152c3f5",
+      "author": "Quick Lion",
+      "entry": "https://contest.com/artists/entry7298",
+      "entryId": 7298,
+      "sourceFilename": "SnowBoardPD.tgs",
+      "tgsSha256": "226dd6625527472a0e04389201982c2dbae96384c6691fe77b4eb92ed75241f3",
+      "posterSha256": "4e175f9866dba65dc438bb64e0f523ce369f265e021078990864e62a57afdd6d"
+    },
+    {
+      "id": "7306-2d799bcf39",
+      "author": "Slim Seal",
+      "entry": "https://contest.com/artists/entry7306",
+      "entryId": 7306,
+      "sourceFilename": "kozel tgs.tgs",
+      "tgsSha256": "303c6d04c882c9799cdce0fddc86237b49ee34d2f7ca85d282e0af011acf9ef5",
+      "posterSha256": "c702bbc473ab3a26b0ea879099c3f71bf746818d52c40d6ead9ae1975bd27961"
+    },
+    {
+      "id": "7309-c902e71d05",
+      "author": "Posh Dodo",
+      "entry": "https://contest.com/artists/entry7309",
+      "entryId": 7309,
+      "sourceFilename": "5) Achilles.tgs",
+      "tgsSha256": "9b2122ca254deee8b79d6935fae0c3965107d1199dd5de24bd41a18702e26035",
+      "posterSha256": "f803d0667bb7fb0e8b4257038a4ac5f3ca9968cc3960c2edd35602e2139b47b1"
+    },
+    {
+      "id": "7314-eb9191f620",
+      "author": "Agile Sloth",
+      "entry": "https://contest.com/artists/entry7314",
+      "entryId": 7314,
+      "sourceFilename": "HeroDurovTG.tgs",
+      "tgsSha256": "f6e73a35670dae43400c91c31606046a0aeff4e658753a5c2475b518cb270953",
+      "posterSha256": "bd84c27d827aac2c865ae96d3f547b1399c25195eeab7b98ce5de51db3f71b86"
+    },
+    {
+      "id": "7314-c2feee313e",
+      "author": "Agile Sloth",
+      "entry": "https://contest.com/artists/entry7314",
+      "entryId": 7314,
+      "sourceFilename": "StreetFighterDurov.tgs",
+      "tgsSha256": "9b01f03408e4bfb480b2e23b6bc1cb1ebf736c4b5b91dd6fec2a3e83bc649ad9",
+      "posterSha256": "9d4164cbd52a816da03aae999a323d50c1323eb39952ba84292f08e9001fb215"
+    },
+    {
+      "id": "7322-f221a70e3f",
+      "author": "Tactful Goat",
+      "entry": "https://contest.com/artists/entry7322",
+      "entryId": 7322,
+      "sourceFilename": "PD-Santa.tgs",
+      "tgsSha256": "b956e74ed929608ab34cae6058f15772c53c61c33100212497f62e2218c5a4c5",
+      "posterSha256": "fe9c4ff4524a42a9ae05293dbf996280f7401897ec556683843edc11e691240a"
+    },
+    {
+      "id": "7322-b54f5b6a0c",
+      "author": "Tactful Goat",
+      "entry": "https://contest.com/artists/entry7322",
+      "entryId": 7322,
+      "sourceFilename": "PD-TON.tgs",
+      "tgsSha256": "0efe42d79cc0777e9cb0c2b92e53268da74c5199fbcd5423b55477eadb7135a0",
+      "posterSha256": "dbbe7d9898c472a918239141b6676532b2a51294424b2a036c6fc0dddbd60783"
+    },
+    {
+      "id": "7322-d9d0791c46",
+      "author": "Tactful Goat",
+      "entry": "https://contest.com/artists/entry7322",
+      "entryId": 7322,
+      "sourceFilename": "PD-dumbbells.tgs",
+      "tgsSha256": "028057ad80e0f00f88cd3975e8daf4cc5c5da0c316677111504bbc674031eecd",
+      "posterSha256": "f3b2529d7390fe60c067faad7e56db11cfa700adf66a949695c7116ffa9317fe"
+    },
+    {
+      "id": "7329-9d5d08d0d3",
+      "author": "Stout Lynx",
+      "entry": "https://contest.com/artists/entry7329",
+      "entryId": 7329,
+      "sourceFilename": "Gift_Durov_#1_Spartan.tgs",
+      "tgsSha256": "d6470835c8b98f56d5e4536cb76cebe3e635f3899bcd4d6efb308bc1c389350d",
+      "posterSha256": "a825168f7ca120276a0745ea5909e2e5ccd30b292ccaafc3f45a382fb7849035"
+    },
+    {
+      "id": "7334-3bf1380cb8",
+      "author": "Jolly Bull",
+      "entry": "https://contest.com/artists/entry7334",
+      "entryId": 7334,
+      "sourceFilename": "PD1.tgs",
+      "tgsSha256": "5d22b97356df0cb49e0a96ee7d4ee40332581886d184743b464cc2b2c8c84dfe",
+      "posterSha256": "9989d6d9b76aac42b91d9a34d6db62579b2416647486b70c003e1b23c3962033"
+    },
+    {
+      "id": "7334-cc44063952",
+      "author": "Jolly Bull",
+      "entry": "https://contest.com/artists/entry7334",
+      "entryId": 7334,
+      "sourceFilename": "PD2.tgs",
+      "tgsSha256": "43d811e566497ee10195cf70af612818b17c664ecc4bcb9a19918baf17da6071",
+      "posterSha256": "7bf1c29abac068afc41e01cc9be4af39d4e1ce25179243438ef36f9872906725"
+    },
+    {
+      "id": "7335-8911d50e0a",
+      "author": "Mad Puma",
+      "entry": "https://contest.com/artists/entry7335",
+      "entryId": 7335,
+      "sourceFilename": "PD magic TON.tgs",
+      "tgsSha256": "c1f9fc81f22959a6054511740760486605755ec18ca6cd7f533a03cd49e76eba",
+      "posterSha256": "345da2d37c97aa54e778ac97237fb3398926525cd57c371697d76472deb68258"
+    },
+    {
+      "id": "7352-9f35cf5aa4",
+      "author": "Shiny Fish",
+      "entry": "https://contest.com/artists/entry7352",
+      "entryId": 7352,
+      "sourceFilename": "OmniMan.tgs",
+      "tgsSha256": "1fb9ebb99dcdc275326786407daff52df1b38078e7dea5c95d33d90008303265",
+      "posterSha256": "dc6a50d30eeaaae09342cb1a4b73d28a8f10e6fba802ff319e51bfd60df44a17"
+    },
+    {
+      "id": "7352-5cca336de1",
+      "author": "Shiny Fish",
+      "entry": "https://contest.com/artists/entry7352",
+      "entryId": 7352,
+      "sourceFilename": "SlaughterToPrevail.tgs",
+      "tgsSha256": "1d568903ad7157f2697468669b971293f2c421d44a149f7a6e7d0d6d997b2921",
+      "posterSha256": "a1b89142fc13417b8e9249c7c09b45aa76da8467cf76625971720173bc16562b"
+    },
+    {
+      "id": "7354-1dff627b2c",
+      "author": "Big Lynx",
+      "entry": "https://contest.com/artists/entry7354",
+      "entryId": 7354,
+      "sourceFilename": "HULK.tgs",
+      "tgsSha256": "95e5fc22dc085d2b7d37b978c76fa2fdca94d26ff4e78c466f1db4e650173bbd",
+      "posterSha256": "ec9427a1446f0fe3adc23aed2b484ffdf3a3c347c247e508f542511505f4fe27"
+    },
+    {
+      "id": "7354-745c70ac06",
+      "author": "Big Lynx",
+      "entry": "https://contest.com/artists/entry7354",
+      "entryId": 7354,
+      "sourceFilename": "LIBERTY.tgs",
+      "tgsSha256": "bd11ed598ca438a81bb7a3771e5ec768a1d396df61c8eed40fbf0a78347b31fe",
+      "posterSha256": "9bbdcba4525081da6c8f8716bc968680ce1070b53dd34198ceeb4cc29823cb69"
+    },
+    {
+      "id": "7354-f811e482ac",
+      "author": "Big Lynx",
+      "entry": "https://contest.com/artists/entry7354",
+      "entryId": 7354,
+      "sourceFilename": "PRISONER.tgs",
+      "tgsSha256": "bf81b69a88e9eccad21e3c486e0bfb36e05c8e62f4c544ab57bfe976a60eeae7",
+      "posterSha256": "a901b692dce3d0825aa9537bfb7d00cea27c99495b926782350d6218edb6131a"
+    },
+    {
+      "id": "7354-2f49a3c495",
+      "author": "Big Lynx",
+      "entry": "https://contest.com/artists/entry7354",
+      "entryId": 7354,
+      "sourceFilename": "sticker.tgs",
+      "tgsSha256": "28f7104e7c714f00a6cd86865c81b177bb4a956c06a55d3ced67abd04137b0dc",
+      "posterSha256": "446b1a30a91f8a20608e4800c7d68be3d1598ca4469abfddef2061781fed12ea"
+    },
+    {
+      "id": "7360-45d6a4ffb2",
+      "author": "Gifted Lizard",
+      "entry": "https://contest.com/artists/entry7360",
+      "entryId": 7360,
+      "sourceFilename": "SkeletonPD.tgs",
+      "tgsSha256": "11b3291d416b5358e978bc7ceb8ed004e4ca548902738ee36c022175825f55c2",
+      "posterSha256": "7ffcf14bee55708da68536ebe27fce00e80f163fb877f271e7672072083dc4dc"
+    },
+    {
+      "id": "7362-5e0b81664e",
+      "author": "Regal Gorilla",
+      "entry": "https://contest.com/artists/entry7362",
+      "entryId": 7362,
+      "sourceFilename": "PD-chuma.tgs",
+      "tgsSha256": "073112c12ec98e6441cc0ecb02a4a27983d07b87b453ec6b8927a3820bb55cbd",
+      "posterSha256": "2433604ddfeeca52075433fc2ae6942fc550fd2fc4593037b9e3b1ff85cf2160"
+    },
+    {
+      "id": "7380-5a6fdfb5e6",
+      "author": "Sunny Unicorn",
+      "entry": "https://contest.com/artists/entry7380",
+      "entryId": 7380,
+      "sourceFilename": "Adam.tgs",
+      "tgsSha256": "4ea84ac84f41ad9344f36bf5ec4b11385e0949c202b1eaae905b282eced4344c",
+      "posterSha256": "c99191ff5a273a09742e448ee3182b3589fd7f2bfaa1b427cb8ec5382e6cd81e"
+    },
+    {
+      "id": "7381-1070c2c060",
+      "author": "Fluffy Walrus",
+      "entry": "https://contest.com/artists/entry7381",
+      "entryId": 7381,
+      "sourceFilename": "pdGold.tgs",
+      "tgsSha256": "bb370937255df7c77c8a07e7d1f7a291baaf86ff4f0bfd6058abaa809b17d083",
+      "posterSha256": "5706f419d1ff3818c3c598b147b9b245f93b00b104717afdc38d0009ec49bc57"
+    },
+    {
+      "id": "7381-85ce1f7423",
+      "author": "Fluffy Walrus",
+      "entry": "https://contest.com/artists/entry7381",
+      "entryId": 7381,
+      "sourceFilename": "pdsilverfnl.tgs",
+      "tgsSha256": "7e13ebd3efe23e4f93656bd7b19d2f73a1be0c77faa578fa915c0ad283dd0568",
+      "posterSha256": "eb398094f73867856e3ce350d3356b84cc4c833464ef33783204c99fb8f2fb4c"
+    },
+    {
+      "id": "7382-bc6c4aef71",
+      "author": "Daring Rat",
+      "entry": "https://contest.com/artists/entry7382",
+      "entryId": 7382,
+      "sourceFilename": "Harry Potter.tgs",
+      "tgsSha256": "eeb82274389a9d6f9521e6bc9f081874429945ff749ee7f2aaf85e0787bd8465",
+      "posterSha256": "ad525ed3296b53566bebea74f418f1bb037d1f69a7b545cd46fb566315530289"
+    },
+    {
+      "id": "7382-b990d43d13",
+      "author": "Daring Rat",
+      "entry": "https://contest.com/artists/entry7382",
+      "entryId": 7382,
+      "sourceFilename": "Ninja.tgs",
+      "tgsSha256": "0e2c7077c65e362505d80f858ef294ee19523fb8f1125c4cdfa3976ac03aeb5d",
+      "posterSha256": "2de1ddf1b4640b9ff43aff0c768257f3417006568ca9d83e5f95c8bd8d1b6fe0"
+    },
+    {
+      "id": "7382-1159551588",
+      "author": "Daring Rat",
+      "entry": "https://contest.com/artists/entry7382",
+      "entryId": 7382,
+      "sourceFilename": "UFC.tgs",
+      "tgsSha256": "6740572d3fe4512e2818cce04664df956444424c83b6d33a32ec8768f6722971",
+      "posterSha256": "4aa628febf42da71ef6957691aaab079f0169724d2d2cc634a65687bc34e27f2"
+    },
+    {
+      "id": "7383-3b326dbb68",
+      "author": "Kind Lizard",
+      "entry": "https://contest.com/artists/entry7383",
+      "entryId": 7383,
+      "sourceFilename": "2-PD-kingleonidas-with-helmet.tgs",
+      "tgsSha256": "dc38787e2937505723b6473f4d30088a03b0751b5658fd1a83d82b51eb5d8c6e",
+      "posterSha256": "bc019db8a24b64d7e66384d393d52f11358a4b0efd7beb2df9ca3ba46f882e96"
+    },
+    {
+      "id": "7401-8ddb995c1b",
+      "author": "Night Cockroach",
+      "entry": "https://contest.com/artists/entry7401",
+      "entryId": 7401,
+      "sourceFilename": "Daddy.tgs",
+      "tgsSha256": "a09aa6dc0932e6332d4399cdb9914fa1d0db8e2f6c02c5b9657e90781d379ace",
+      "posterSha256": "a27cb63bf95a5ca243f4ed85bd75c391d21350d15ef5f2283bbb74476fa165d4"
+    },
+    {
+      "id": "7406-d28f87d0a3",
+      "author": "Witty Meerkat",
+      "entry": "https://contest.com/artists/entry7406",
+      "entryId": 7406,
+      "sourceFilename": "мумия.tgs",
+      "tgsSha256": "b060f9ddb0aaef048e57618562e102ed62d085fa25cdc449a047ff6021a0a55d",
+      "posterSha256": "96780d9d96957e05dbc700ead9138860d2cb4c866a16634e271bcaf946bdeb2e"
+    },
+    {
+      "id": "7406-405f3eea98",
+      "author": "Witty Meerkat",
+      "entry": "https://contest.com/artists/entry7406",
+      "entryId": 7406,
+      "sourceFilename": "Стекляшка.tgs",
+      "tgsSha256": "5ee9e05bb6531a86dfb7fe1b4eafadd3464ea7b729e8511ef1d2846f3911cd57",
+      "posterSha256": "4fd0472338ace19f90e66bbdeae8df130a5511ef3b597498c76b4589a22f212d"
+    },
+    {
+      "id": "7406-6c0626df6e",
+      "author": "Witty Meerkat",
+      "entry": "https://contest.com/artists/entry7406",
+      "entryId": 7406,
+      "sourceFilename": "Заключенный.tgs",
+      "tgsSha256": "3c399397c854d92c0ceebe6520c14ab20d88d3a873b6311a74b23508f9393eb4",
+      "posterSha256": "c27958010f15ed3ffc2d64702f382572012b93677f5e70b1623e5f1b739d5711"
+    },
+    {
+      "id": "7410-dbb35c3f1b",
+      "author": "Bright Frog",
+      "entry": "https://contest.com/artists/entry7410",
+      "entryId": 7410,
+      "sourceFilename": "ZEUSE.tgs",
+      "tgsSha256": "3fce39c83a0267546a5212cd8a62eede9f9307d84cc7c7c31896578b011c5533",
+      "posterSha256": "2ff023dcbd071fb91fc7f8668b5dc4b00a5e0e93359681726e51057aca0400dc"
+    },
+    {
+      "id": "7412-5bf9d5f6f6",
+      "author": "Fierce Mantis",
+      "entry": "https://contest.com/artists/entry7412",
+      "entryId": 7412,
+      "sourceFilename": "pd_star.tgs",
+      "tgsSha256": "d1597344a43056bad58d97a5bf3ffe509079379639f72759b254a61a44e5b016",
+      "posterSha256": "9452fbce1bf82d84adffde4d9ee3953bd1c458d778e9c8b014a6e75606586185"
+    },
+    {
+      "id": "7419-8549dc3615",
+      "author": "Gifted Tiger",
+      "entry": "https://contest.com/artists/entry7419",
+      "entryId": 7419,
+      "sourceFilename": "PD-WW2-Soldier.tgs",
+      "tgsSha256": "5da63d4294944ce1c8105d0d99fc0139c497a45419c8c3af1cf2fcff04ed3da2",
+      "posterSha256": "96e8acd2e9bb9aeff346c36203627ff5e0175d33c34a6c8adf156402902277d0"
+    },
+    {
+      "id": "7434-7b79117333",
+      "author": "Tanned Cobra",
+      "entry": "https://contest.com/artists/entry7434",
+      "entryId": 7434,
+      "sourceFilename": "Gold_FunkoPD.tgs",
+      "tgsSha256": "a279d22e9651d2c113bcab24028707628740cc97a9a9f100710ff6d2afed05dc",
+      "posterSha256": "6edb014f46c3b7af79c1d6652f0bb06211d302475a34df08b8b7297af59d4989"
+    },
+    {
+      "id": "7435-543d94b589",
+      "author": "Merry Gnat",
+      "entry": "https://contest.com/artists/entry7435",
+      "entryId": 7435,
+      "sourceFilename": "PD_Boy.tgs",
+      "tgsSha256": "4efffab6d1b00146b7dd0636bcd63bb2dab524d161902b90ac81fe0d6bacaed8",
+      "posterSha256": "3c5aeeb4c36b644c584f01beafad0c78bcb5ae2ca780ec8882a9131050992f96"
+    },
+    {
+      "id": "7455-cb3ae18980",
+      "author": "Cuddly Starfish",
+      "entry": "https://contest.com/artists/entry7455",
+      "entryId": 7455,
+      "sourceFilename": "Fire_Wizard_.tgs",
+      "tgsSha256": "76db7b4362dd58730004d521e9891425387448311baccd4385c03faf3fa0d586",
+      "posterSha256": "6e762126f541118186a1a3ddd5674d7b8fabd873573aca7dbfb889baf8b21061"
+    },
+    {
+      "id": "7455-dcb45464a3",
+      "author": "Cuddly Starfish",
+      "entry": "https://contest.com/artists/entry7455",
+      "entryId": 7455,
+      "sourceFilename": "Hero lantern_.tgs",
+      "tgsSha256": "fabd4794ce95aafd7a647b4ffc25259d75e264de0c13f104429b8c9d10a5cca1",
+      "posterSha256": "a7f78a72f8501ae4bafe7bd07c90fa9e4daa1222a8f28e3d3d7d61eb8884c9fd"
+    },
+    {
+      "id": "7455-557b4fea1b",
+      "author": "Cuddly Starfish",
+      "entry": "https://contest.com/artists/entry7455",
+      "entryId": 7455,
+      "sourceFilename": "Levitating Meditating.tgs",
+      "tgsSha256": "27e9f6e6f1b4fff3be7042c08836c5a82f9aa6ddfda20f350e953388bddf4347",
+      "posterSha256": "8353b843241f9d65cd43640c7f2e42ec185809c7480eef964cc3a16b3ad46511"
+    }
+  ]
+}

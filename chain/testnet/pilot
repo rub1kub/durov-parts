@@ -1,0 +1,19 @@
+#!/usr/bin/python3
+"""Portable POSIX lock for the live operator or single-purpose registrar signer."""
+import fcntl
+import os
+from pathlib import Path
+import sys
+
+base = Path(__file__).resolve().parent
+registrar = Path(sys.argv[0]).name == "bind-referral"
+args = sys.argv[1:]
+if registrar or (args and args[0] in {"run", "claim"}):
+    private = os.environ.get("TESTNET_REGISTRAR_FILE") if registrar else next(
+        (args[i+1] for i, v in enumerate(args[:-1]) if v == "--private"), None)
+    if not private:
+        sys.exit("Missing private signer file.")
+    lock_fd = os.open(private, os.O_RDONLY | os.O_NOFOLLOW)
+    fcntl.flock(lock_fd, fcntl.LOCK_EX)
+    os.set_inheritable(lock_fd, True)
+os.execvp("node", ["node", str(base / ("registrar.mjs" if registrar else "cli.mjs")), *args])

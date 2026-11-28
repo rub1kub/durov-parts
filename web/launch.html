@@ -1,0 +1,39 @@
+<main class="launch-notice" id="launch-notice" lang="ru" data-opens="__OPENS__">
+  <header class="launch-clock">
+    <h1 id="launch-title" data-en="__NOTICE_EN__">__NOTICE_RU__</h1>
+    <div class="launch-countdown" role="timer" aria-live="off" aria-labelledby="launch-title">
+      <span class="launch-days"><b>––</b><small aria-hidden="true" data-en="d">дн</small><small class="visually-hidden" data-en="days">дни</small></span>
+      <span><b>––</b><small class="visually-hidden" data-en="hours">часы</small></span>
+      <span><b>––</b><small class="visually-hidden" data-en="minutes">минуты</small></span>
+      <span><b>––</b><small class="visually-hidden" data-en="seconds">секунды</small></span>
+    </div>
+  </header>
+  <figure class="launch-gallery show-cards" data-prints="__PRINTS__" data-card-root="__CARD_ROOT__">
+    <div class="launch-deck">
+      <button class="launch-step" type="button" data-shift="-1" aria-label="Предыдущая NFT" data-en-label="Previous NFT"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button type="button" class="card-stage" data-shift="1" aria-describedby="launch-card-hint" aria-label="Part #__FIRST_PRINT__">__CARD_FACES__</button>
+      <button class="launch-step" type="button" data-shift="1" aria-label="Следующая NFT" data-en-label="Next NFT"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <figcaption>
+      <span class="visually-hidden" data-print-title>Part #__FIRST_PRINT__</span><small id="launch-card-hint" data-en="Drag to rotate">Потяните, чтобы повернуть</small>
+    </figcaption>
+  </figure>
+  <section class="launch-referrals" aria-labelledby="launch-invite-toggle">
+    <h2><button type="button" id="launch-invite-toggle" aria-expanded="false" aria-controls="launch-invite-details">
+      <span data-en="Invite friends">Пригласить друзей</span>
+      <small><b data-reward>__REWARD__%</b> <span data-en="of fees">комиссии</span></small>
+    </button></h2>
+    <div class="launch-details" id="launch-invite-details" inert aria-hidden="true"><div><div class="launch-detail-body">
+      <p><span data-en="You earn">Вы получаете</span> <b data-reward>__REWARD__%</b> <span data-en="of the platform fee on purchases by friends you invite.">комиссии площадки с покупок приглашённых друзей.</span></p>
+      <div class="launch-link" hidden>
+        <input type="text" id="launch-link" readonly spellcheck="false" dir="ltr" aria-label="Ваша ссылка для друзей" data-en-label="Your invite link">
+        <button type="button" id="launch-copy" aria-label="Скопировать ссылку" data-en-label="Copy invite link"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="3"/><path d="M15 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h2"/></svg></button>
+      </div>
+      <a class="launch-share" id="launch-share" href="https://t.me/__BOT_USERNAME__?startapp" data-en="Get my link in Telegram">Получить ссылку в Telegram</a>
+      <p class="launch-wallet-note" data-en="Link your TON wallet after launch, before your friend’s first purchase.">Для выплат привяжите TON-кошелёк после старта, до первой покупки друга.</p>
+      <p class="launch-feedback" role="status"></p>
+    </div></div>
+    </div>
+  </section>
+  <button class="text-button" id="launch-retry" type="button" data-en="Retry" hidden>Повторить</button>
+</main>

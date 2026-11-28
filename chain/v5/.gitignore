@@ -1,0 +1,5 @@
+.acton/
+!build/
+build/*
+!build/NftCollection.json
+!build/ReferralExtension.json

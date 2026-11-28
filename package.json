@@ -1,0 +1,7 @@
+{
+  "name": "durov-parts", "version": "1.0.0", "private": true, "type": "module",
+  "engines": {"node": ">=22.13"},
+  "scripts": {"build": "node scripts/build.mjs", "start": "node server/main.mjs", "test": "node --test tests/*.test.mjs", "media": "python3 scripts/media.py", "art:puzzle": "node scripts/puzzle-art/export.mjs"},
+  "dependencies": {"@ton/core": "0.63.1", "@ton/ton": "16.3.0"},
+  "devDependencies": {"@tonconnect/ui": "5.0.3", "esbuild": "0.28.2", "lottie-web": "5.13.0"}
+}

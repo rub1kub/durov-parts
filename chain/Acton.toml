@@ -1,0 +1,35 @@
+[package]
+name = "durov-parts"
+description = "Durov Parts backed NFT release"
+version = "0.1.0"
+license = "MIT"
+
+[toolchain]
+acton = "1.1.0"
+
+[contracts.NftCollection]
+display-name = "NftCollection"
+src = "contracts/NftCollection.tolk"
+depends = ["NftItem"]
+
+[contracts.NftItem]
+display-name = "NftItem"
+src = "contracts/NftItem.tolk"
+depends = []
+
+[test]
+exclude = ["v4/**"]
+
+[fmt]
+width = 100
+ignore = []
+
+[import-mappings]
+acton = ".acton"
+contracts = "contracts"
+gen = "gen"
+tests = "tests"
+wrappers = "wrappers"
+
+# Check full Acton.toml reference and all available keys:
+# https://ton-blockchain.github.io/acton/docs/acton-toml
